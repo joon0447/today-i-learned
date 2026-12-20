@@ -24,9 +24,9 @@
 
 **로드 순서**
 
-1. AGENTS.override.md (파일이 존재하는 경우)
-2. 저장소에 있는 AGENTS.md ( 및 하위디렉터리에 있는 것)
-3. 사용자 수준의 ~/.codex/AGENTS.md
+1. **전역 지침**: `~/.codex/AGENTS.override.md` 또는 `~/.codex/AGENTS.md`
+2. **프로젝트 루트 지침**: 프로젝트 루트의 `AGENTS.override.md` 또는 `AGENTS.md`
+3. **하위 디렉터리 지침**: 현재 작업 디렉터리까지 경로에 있는 지침
 
 ### 효과적인 프로젝트 지침 작성하기
 
@@ -104,9 +104,9 @@
 - 모든 변경사항은 팀장의 검토를 거칠 것
 ```
 
-### 컨텍스트 창 관리 및 토근 예산 책정
+### 컨텍스트 창 관리 및 토큰 예산 책정
 
-- AGENTS.md 파일의 내용은 매 턴마다 모델의 컨텍스트 창에 로드 된다.
+- Codex는 세션을 시작할 때 적용할 AGENTS.md 를 수집한다.
 - 장시간 세션의 경우 토큰을 많이 소비할 수 있다.
 - 컨텍스트를 효율적으로 관리하기 위한 전략
 
@@ -128,7 +128,7 @@
 - 배포 방법은 docs/deployment.md 를 참고하세요.
 ```
 
-### AGENTDS.md 파일의 호환성
+### AGENTS.md 파일의 호환성
 
 - AGENTS.md 파일은 Codex 뿐만 아니라 Claude, Cursor, Copilot Workspace, Gemini 및 다른 에이전트에서 작동한다.
     - 오픈 소스 프로젝트에서는 모든 AI 에이전트가 효과적으로 기여할 수 있도록 AGENTS.md 파일을 포함할 수 있다.
