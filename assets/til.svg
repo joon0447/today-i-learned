@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" width="960" height="180">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a6c9ee" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="180" rx="18" fill="#15263c"/>
+  <rect width="960" height="180" rx="18" fill="url(#grid)"/>
+  <path fill="#ffbb68" d="M868 0h32v65l-16-12-16 12z"/>
+  <g font-family="Verdana, sans-serif" font-weight="bold">
+    <text x="55" y="57" font-size="15" letter-spacing="4" fill="#86e1d1">JOON0447 / DEV NOTES</text>
+    <text x="52" y="125" font-size="56" letter-spacing="-2" fill="#fffaf0">Today I Learned</text>
+  </g>
+  <g transform="translate(749 91) rotate(-9)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-77-43Q-32-50 0-31Q32-50 77-43V53Q32 46 0 65Q-32 46-77 53Z" fill="#59bfb7"/>
+    <path d="M-69-52Q-32-56 0-39Q32-56 69-52V43Q32 39 0 55Q-32 39-69 43Z" fill="#fff8df"/>
+    <path d="M0-39V54" stroke="#d6cbb1" stroke-width="3"/>
+    <path d="M-52-28l33 6m-33 12 33 6m-33 12 22 4" stroke="#91abae" stroke-width="5"/>
+    <path d="M27-14L15 0l12 10m20-28L59-8 47 6" stroke="#247e80" stroke-width="5" fill="none"/>
+  </g>
+  <path d="M641 42v22m-11-11h22m218 61v28m-14-14h28" stroke="#ffbb68" stroke-width="4" stroke-linecap="round"/>
+</svg>
